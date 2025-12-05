@@ -1,0 +1,5 @@
+1. You can only hold one object at a time.
+2. Whenever you want to put done an object, You should find an receptacle first. Otherwise, you will drop it on the ground!
+3. If you put down an object, it will not in your hand!
+4. If you already holding an object, every attempt of pick up another object will failed.
+5. The action may failed. If an action failed, the environment won't change.

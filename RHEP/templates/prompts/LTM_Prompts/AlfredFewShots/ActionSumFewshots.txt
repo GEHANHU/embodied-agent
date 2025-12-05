@@ -1,0 +1,173 @@
+#### Example 1 - Failure
+~~~INPUT
+Current Log: 
+'''
+In this iteration, I attempted to slice the apple again while holding the knife.
+However, the action failed due to improper positioning and orientation, as indicated
+by the environmental feedback. I am still holding the knife and facing the refrigerator, with the
+apple nearby on the kitchen counter. Considering my previous memory, it is clear
+that precise alignment is crucial for successfully slicing the apple, and I need
+to continue refining my technique.
+'''
+
+History: '''First, I found myself in a new environment with various
+    objects on the countertop and successfully located an apple and a knife. Then,
+    after picking up the knife, I attempted to slice the apple but failed multiple
+    times due to improper positioning and orientation, despite holding the knife correctly;
+    each failure highlighted the need for precise alignment. After these attempts,
+    I observed a close-up view of the fridge in front of me.
+'''
+
+Capable Actions:
+- find
+- pick_up
+- put_down
+- slice
+- open
+~~~
+
+~~~Reasoning
+Repeatedly failed to slice an apple, therefore the robot's thoughts are no longer reliable. 
+Thus the casue of failure is not improper positioning or orientation or alignment. I must analyze the environment it perceived. 
+There is a refrigerator in front of it, which is a container that may contain the apple. The robot never tried to open it.
+~~~
+
+~~~OUTPUT
+Outcome: Failure
+
+Semantic Memory:
+- Must stop executing the same action function that repeatedly fails, and try another action.
+- Try to interact with the environment, such as opening containers(refrigerator, drawer, oven...).
+~~~
+
+#### Example 2 - Failure
+~~~INPUT
+Current Log: 
+'''
+I attempted to pick up a knife, but the action was invalid because the knife
+is not visible.
+'''
+
+History: ''''''
+
+Capable Actions:
+- find
+- pick_up
+~~~
+
+~~~Reasoning
+Trying to pick up a knife before find one.
+~~~
+
+~~~OUTPUT
+Outcome: Failure
+
+Semantic Memory:
+- Must find the object before pick it up.
+~~~
+
+#### Example 3 - Failure
+~~~INPUT
+Current Log: 
+'''
+In this iteration, I attempted to pick up the tomato using the `pick_up` action.
+However, the action was invalid because I am currently holding a butterknife.
+The written description confirms that the last action is invalid due to already
+holding an object. Observing the image, I can see the sliced tomato on the countertop,
+along with the potato and tray. The environment remains consistent with the tiled
+floor and window lighting unchanged. Since the attempt to pick up the tomato failed,
+I need to consider my next steps while still holding the butterknife.
+'''
+
+History: ''''''
+
+Capable Actions:
+- find
+- pick_up
+- slice
+- put_down
+~~~
+
+~~~Reasoning
+Trying to pick up the tomato with occupied hands.
+~~~
+
+~~~OUTPUT
+Outcome: Failure
+
+Semantic Memory:
+- Consider the avaliability of hands(and empty your hands if neccessary) before pick up another object.
+~~~
+
+#### Example 4 - Failure
+~~~INPUT
+Current Log: 
+'''
+After attempting to slice the tomato, I realized that the action was invalid and
+the slicing failed. This suggests that I might not be close enough to the tomato
+or it is not properly positioned for slicing. I need to reassess my
+position relative to the tomato.
+'''
+
+History: ''''''
+
+Capable Actions:
+- find
+- pick_up
+- slice
+~~~
+
+~~~Reasoning
+Slicing failed due to spatial reasons.
+~~~
+
+~~~OUTPUT
+Outcome: Failure
+
+Semantic Memory:
+- Consider find the object before slicing it.
+~~~
+
+#### Example 5 - Success
+Current Log: 
+~~~INPUT
+'''
+I executed the `find` action to locate a tomato. The action was successful,
+and now I am close to the object even though it wasn''t initially visible in my
+field of view. Observing the environment, I can see a tomato on the countertop
+near a sink with a potato inside it. I am ready for the next step in my task.
+'''
+
+History: ''''''
+
+Capable Actions:
+- find
+~~~
+
+~~~OUTPUT
+Outcome: Success
+~~~
+
+#### Example 6 - Success
+~~~INPUT
+Current Log: 
+'''
+After attempting to pick up the tomato, I realized I was still holding a butterknife,
+which made the action invalid. Then, I decided to put down the object I was holding.
+The environmental feedback confirms that the `put_down()` action executed successfully.
+Now, observing the image, I can see the sliced tomato on the countertop along
+with the potato and tray. With the butterknife now placed down, I am ready
+for my next action without any objects in hand.
+'''
+
+History: ''''''
+
+Capable Actions:
+- find
+- pick_up
+- put_down
+~~~
+
+~~~OUTPUT
+Outcome: Success (reasoning: this is a report of executing put_down() not picking up a tomato)
+~~~

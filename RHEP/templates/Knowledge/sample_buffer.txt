@@ -1,0 +1,135 @@
+1. How to use put_down 1: Use pick_up + find + put_down to move an object to an receptacle
+Action Plan:
+- find("apple") # You need to find the apple before picking it up (You may not directly see the apple, but you can still call pick_up!)
+- pick_up("apple") # 1. Pick up the object. Now the apple is in your hand!
+- find("CounterTop_2") # 2. You must find or get close to the receptacle while holding the object. (Even if you can see the CounterTop_2, you still need to call `find` to get close to it!)
+- put_down() # 3. Put the apple in your hand down on CounterTop_2.
+
+2. How to use put_down 2: Common error you may encounter: Do not put_down before you find receptacle! Otherwise, you drop it!
+Action Plan:
+- find("apple")
+- pick_up("apple")
+- put_down() # ERROR: If you directly put down the object after picking it up, you will drop it on the floor!!!!
+- find("apple") # As you drop the apple on the floor, you need to find it and pick it up again
+- pick_up("apple") # Now you are holding the apple
+- find("GarbageCan") # Then find the receptacle before you put the apple down!
+- put_down()
+
+3. How to use put_down 3: You should open the receptacle before put_down if a receptacle is closed.
+Action Plan:
+- find("apple")
+- pick_up("apple") # After picking the apple up, you must find the receptacle.
+- find("fridge") # Fridge is initially closed. Now you are holding an apple.
+- open("fridge") # You should open the fridge to put the apple down. Please note that **You can open the fridge with an apple in your hand! You don't need to drop the object in your hand to open the receptacle!** 
+- put_down() # Now you put down the apple in your hand to the fridge.
+
+4. How to use `find` 1: Find and operate object.
+Action Plan:
+- find("apple") # If you can not see an apple, you can call find to get close to it.
+- pick_up("apple") # After finding the apple, you can pick it up / slice it / turn it on or off / open or close it, etc.
+
+5. How to use `find` 2: Find an object in a receptacle.
+Action Plan:
+- find("lettuce") # Now you may only see a fridge. This is because lettuce is in the fridge.
+- find("fridge") # Call find to get close to the fridge. (Even you can see the fridge now)
+- open("fridge")
+- find("lettuce") # After opening the fridge, you may still not see the lettuce you want to pick up.
+- pick_up("lettuce") # But the pick_up action may work for objects you are close to but can not see!
+
+6. How to use `find` 3: Get close to the receptacle/object
+Action Plan:
+- find("CounterTop") # You may see ButterKnife on the CounterTop_2.
+- find("ButterKnife") # But you still need to call the `find` action to get close to ButterKnife if you want to pick it up.
+- pick_up("ButterKnife") 
+
+7. How to clean an object 1. (Using sink)
+Action Plan:
+- find("lettuce")
+- pick_up("lettuce") # You need to hold the lettuce first before you try to move to the sink !!!!
+- find("sink") # Call find to navigate close to the sink.
+- put_down() # IMPORTANT: You must put down lettuce (The object you want to clean) before you turn on the faucet.
+- turn_on("faucet") # The environment will only identify an object as `clean` if and only if **When you turn_on faucet, the object is already in the sink!** 
+- turn_off("faucet")
+- pick_up("lettuce") # Pick lettuce up again and do further operation!
+
+8. How to clean an object 2. (Common error you may meet)
+Action Plan:
+- find("lettuce")
+- pick_up("lettuce")
+- find("sink")
+- turn_on("faucet") # You may accidentally turn on the faucet before you put lettuce down in the sink
+- turn_off("faucet") # You need to turn the faucet off before you put lettuce down.
+- find("sink") # You need to find the sink again to get close to the sink (Even now, you can see the sink directly!) 
+- put_down() 
+- turn_on("faucet") # After putting down the lettuce, you can turn on the faucet again!
+- turn_off("faucet") 
+- pick_up("lettuce") # So please ensure the object is in the sink before you try to turn on the faucet!!!!!!
+
+9. How to slice something (Knife)
+Action Plan:
+- find("knife") # You need to find knife first!!! (You don't need to find a tomato fist.)
+- pick_up("knife") 
+- find("tomato") # After holding a knife, you can try to find a tomato! Please note that you don't need to pick up the tomato during the whole slicing pipeline!
+- slice("tomato") # When slicing object. You should make sure: 1. you are holding a knife. 2. you are close to the object you want to slice!
+- put_down() # After slicing, you may need to put down the knife in your hand to pick up the tomato for further operation!
+- pick_up("tomato") # After dropping the knife, you can pick up the tomato (slice) for further operation!
+
+10. How to slice something (ButterKnife)
+Action Plan:
+- find("ButterKnife") # ButterKnife is the same as knife. If you can not find the knife, you can try ButterKnife instead!!!!!!!
+- pick_up("ButterKnife")
+- find("bread")
+- slice("bread")
+- put_down() # put down the knife
+- pick_up("bread") # notice that now, bread is in the slice. 
+
+11. How to use the fridge to cool down objects.
+Action Plan:
+- find("lettuce")
+- pick_up("lettuce") # Now you are holding lettuce.
+- find("fridge") # Before you try to find a fridge, you must ensure that you are holding the object you want to put down in the fridge!
+- open("fridge") # You need to open the fridge before you put an object in your hand down to the fridge!
+- put_down() # Put down lettuce in your hand to the fridge.
+- close("fridge") # The environment will only identify an object as 'cold' if and only if the object is in the fridge when you close the fridge.
+- open("fridge") 
+- pick_up("lettuce") # After cooling the lettuce down, you can pick it up from the fridge for further operation.
+- find("Cabinet") # For example, if you want to put down cold lettuce in the Cabinet
+- open("Cabinet")
+- put_down() # Open the Cabinet and put down the cooled lettuce in your hand.
+
+
+12. How to use a oven
+Action Plan:
+- find("bread") 
+- pick_up("bread") # Now you are holding bread
+- find("oven") # Before you try to find a oven, you must make sure that you are holding bread!
+- open("oven") # Before you try to put down the objects in the oven, you should ensure the oven is opened!
+- put_down() # Put down bread into the oven. 
+- close("oven") # Before you turn on the oven, you should close it!
+- turn_on("oven") # The object will be considered warm if and only if the object is in the oven when you turn the oven on!
+- turn_off("oven") # Before opening the oven, you should turn it off!
+- open("oven")
+- pick_up("bread") # You should make sure that you are holding the bread before you do further processing.
+- find("DiningTable")
+- put_down()
+
+13. How to deal with Multiple objects. 
+- find("lettuce")
+- pick_up("lettuce")
+- find("Plate")
+- put_down()
+- find("lettuce_2") # We use _2 to identify different object. The first object is "lettuce," and the second is "lettuce_2". They are separate objects!
+- pick_up("lettuce_2")
+- find("Plate")
+- put_down()
+
+14. How to Use a movable receptacle. (Put an object on a movable receptacle and move the movable receptacle with the object to another place)
+Action Plan:
+- find("apple")
+- pick_up("apple") # Now you are holding apple
+- find("pan")
+- put_down() # Put down apple in your hand on a pan (movable receptacle)
+- find("pan") # You need to find the pan again to ensure you are close to it!
+- pick_up("pan") # Now you are holding the **pan with apple in it**
+- find("DiningTable") # You need to find and get close to DiningTable first before you put # put **pan with the apple in it** on the DiningTable!
+- put_down() # put **pan with apple in it** on the DiningTable

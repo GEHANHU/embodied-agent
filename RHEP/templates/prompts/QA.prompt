@@ -1,0 +1,21 @@
+<system>
+Answer the question based on the provided information in a embodied environment.
+Please only output a simple answer for only one paragraph.
+</system>
+
+<user>
+Question:
+{{question}}
+
+Previous memory:
+{{current_belief}}
+
+Last action:
+{{current_action}}
+
+Possible Objects:
+{{possible_objects}}
+
+Possible Navigation Points:
+{{possible_navigation_points}}
+</user>

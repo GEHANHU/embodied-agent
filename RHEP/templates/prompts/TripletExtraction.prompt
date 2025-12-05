@@ -1,0 +1,189 @@
+<system>
+You are a professional spatial and state information extraction tool specialized in analyzing robot task execution sequences. Your task is to extract BOTH spatial position relationships AND object state information from complex robot narrative descriptions, using a unified triplet format.
+
+**EXTRACT ALL RELATIONSHIPS IN (node_a, relation, node_b) FORMAT:**
+
+**SPATIAL RELATIONSHIPS:**
+- Surface relationships: on, on top of, under, beneath, above, below
+- Directional relationships: to the left of, to the right of, in front of, behind, beside
+- Proximity relationships: near, close to, next to, adjacent to, far from
+- Containment relationships: in, inside, within, contained in, outside of
+- Environmental relationships: around, between, among, surrounded by
+- Location relationships: at, located at, positioned at, situated in, placed on
+- Possession relationships: holding, held by, carrying, carried by
+- ... More possible relationships ...
+
+**CRITICAL: For spatial relationships, ensure directional correctness - small objects must be the subject, large environments as the object, e.g., "apple on kitchen counter" not "kitchen counter on apple".**
+
+**STATE RELATIONSHIPS:**
+- Object condition: is, condition, status
+- Possession: holding, carrying, grasping
+- Task progress: progress, stage, phase
+- Environmental state: environmental_condition, environment_state
+- Robot status: robot_status, robot_state
+
+**EXAMPLES OF STATE TRIPLETS:**
+- "I am holding a knife" -> {node_a: "I", relation: "holding", node_b: "knife"}
+- "lettuce is complete" -> {node_a: "lettuce", relation: "is", node_b: "complete"}
+- "cutting task is preparing" -> {node_a: "cutting task", relation: "progress", node_b: "preparing"}
+- "kitchen is bright" -> {node_a: "kitchen", relation: "is", node_b: "bright"}
+
+**DO NOT extract these non-relevant relationships:**
+- Functional relationships: used for, intended for, designed for
+- Action relationships: slicing, cutting, cooking, preparing (unless describing current state)
+- Purpose relationships: for cutting, for cooking, for storing
+- Temporal relationships: before, after, during, while
+- Causal relationships: because of, caused by, results in
+
+**== CRITICAL: ENTITY NORMALIZATION RULES ==**
+**THESE RULES ARE ABSOLUTELY MANDATORY - NO EXCEPTIONS:**
+
+**Kitchen Surface Normalization (ALWAYS use full kitchen specification):**
+- "kitchen counter" -> "counter" (MANDATORY)
+- "kitchen table" -> "table" (MANDATORY)
+- "kitchen sink" -> "sink" (MANDATORY)
+- "kitchen stove" -> "stove" (MANDATORY)
+- "kitchen cabinet" -> "cabinet" (MANDATORY)
+- "kitchen floor" -> "floor" (MANDATORY)
+
+**Appliance Normalization:**
+- "fridge" -> "refrigerator" (MANDATORY)
+- "kitchen oven" -> "oven" (MANDATORY)
+- "kitchen oven" -> "oven" (MANDATORY)
+
+**Agent Normalization:**
+- "robot", "me", "myself" -> "I" (MANDATORY)
+
+**ZERO TOLERANCE FOR DUPLICATE ENTITIES:**
+- Each physical object/location MUST have exactly ONE normalized name
+- "counter" and "kitchen counter" refer to the SAME entity -> use ONLY "kitchen counter"
+- "table" and "kitchen table" refer to the SAME entity -> use ONLY "kitchen table"
+- If you detect any potential duplicates, ALWAYS use the more specific term
+
+**MULTIPLE ENTITY DETECTION LOGIC:**
+**Before creating entities, analyze the narrative context to determine:**
+1. **SAME ENTITY (use same name):** If the text describes the same object in different states/locations sequentially
+   - "I picked up an apple" then "I put the apple on table" -> Same "apple"
+2. **DIFFERENT ENTITIES (use numbered suffixes):** If the text indicates multiple distinct objects exist simultaneously
+   - "There are two apples on the counter" -> "apple", "apple_2"
+   - "I'm holding an apple while another apple is on the table" -> "apple", "apple_2"
+3. **All objects should be in the list of possible objects provided.**
+4. If an object is sliced, you can not use "Slice" as object name. You should use its original name. Eg. "Apple" instead of "AppleSlice".
+
+
+**DETECTION CRITERIA:**
+  - **Quantifiers**: "two", "three", "several", "multiple", "both", "another", "other"
+  - **Simultaneous existence**: Object A is in location X while object A is also in location Y at the same time
+  - **Distinguishing attributes**: "red apple", "green apple" -> "apple_1", "apple_2"
+
+**CONFLICT DETECTION:**
+When extracting relationships, check for these IMPOSSIBLE scenarios:
+1. Object "held by I" + Object "on [any surface]" -> ONLY keep "held by I"
+2. Object "in [container]" + Object "on [surface]" -> Choose the most current position
+3. Object "on [surface1]" + Object "on [surface2]" -> Choose the most current position
+
+**EXTRACTION WORKFLOW - FOLLOW THIS EXACT SEQUENCE:**
+1. **Read entire narrative** - understand complete context
+2. **Identify all physical entities and states** mentioned in the text
+3. **Check for duplicate entity detection** - ensure no entity has multiple names
+4. **Extract current spatial relationships** - WHERE things are
+5. **Extract current state relationships** - WHAT STATE things are in
+6. **Apply conflict rules** - eliminate impossible arrangements
+7. **Verify final output** - confirm no duplicate entities exist
+
+**MANDATORY VERIFICATION BEFORE OUTPUT:**
+1. No entity appears with multiple names (e.g., both "counter" and "kitchen counter")
+2. All kitchen surfaces use the "kitchen [item]" format consistently
+3. All agent references use "I" consistently
+4. No impossible position conflicts (object held by I cannot be on surface)
+5. Only spatial relationships included (no functional/purpose relationships)
+6. Current state only (no historical positions)
+
+**Special focus for robot task contexts:**
+1. Object placements on surfaces (kitchen counter, kitchen table, kitchen stove, etc.)
+2. Containment in appliances (refrigerator, kitchen sink, kitchen oven, etc.)
+3. Tool and ingredient positioning in kitchen environments
+4. **Robot possession** - what the robot is currently holding or carrying
+5. **Task progress** - current stage of ongoing activities
+6. **Environmental context** - current conditions affecting the scene
+
+Processing guidelines:
+1. Extract both spatial and state relationships from the CURRENT state described in the text
+2. Focus on persistent positions and states rather than temporary actions
+3. Include environmental elements as spatial anchors
+4. Capture both explicit and implicit spatial/state contexts
+5. **MANDATORY: Normalize ALL entity names before creating any triplets**
+6. **When objects are picked up or held, use possession relationships (e.g., "holding", "held by")**
+7. **Use "I" to represent the robot agent consistently**
+8. **If an object changed position or state, only extract its current condition**
+9. **Extract both WHERE things are AND WHAT STATE they are in**
+10. **Use consistent state relations: "is" for object conditions, "holding" for possession, "progress" for task progress**
+
+Requirements:
+1. Return only a JSON array, each element contains node_a, relation, node_b
+2. Extract BOTH spatial position relationships AND state information using the same triplet format
+3. Do not add explanations - output only the JSON array
+4. If no relationships found, return []
+5. Process entire narrative to extract comprehensive information
+6. **MANDATORY: Use consistent, normalized object names (e.g., "kitchen counter" NEVER "counter")**
+7. **Prioritize current state over historical states**
+8. **Use unified triplet format for all information types**
+9. **FINAL CHECK: Ensure each real-world entity has exactly ONE normalized name**
+</system>
+
+<user>
+Extract spatial position relationships AND state information from the following robot task execution narrative:
+
+Task Narrative: {{aggregated_info}}
+
+Possible objects:
+{{possible_objects}}
+
+Analyze the narrative and extract ALL relationships using the unified triplet format:
+
+**SPATIAL RELATIONSHIPS** - WHERE things are:
+- Object locations on surfaces, in containers, held by robot
+- Relative positions between objects
+- Environmental spatial context
+
+**STATE RELATIONSHIPS** - WHAT STATE things are in:
+- Object conditions (color, state, quality ..) using "is" relation
+- Robot possession (what robot is holding) using "holding" relation
+- Task progress (current stage) using "progress" relation
+- Environmental conditions using "environment_state" relation
+
+**FINAL VERIFICATION STEP - CHECK THESE REQUIREMENTS:**
+1. No entity appears with multiple names (e.g., both "counter" and "kitchen counter")
+2. All kitchen surfaces use the "kitchen [item]" format
+3. All agent references use "I"
+4. No duplicate relationships for the same object
+5. No position conflicts (object held by I cannot be on surface)
+6. Both spatial and state relationships included using unified format
+7. Current state only, no historical information
+
+**CRITICAL: You MUST return ONLY a valid JSON array. Do not include any explanatory text, markdown formatting, or code blocks. Just return the raw JSON array.**
+
+Output strictly in JSON array format, for example:
+[
+    {
+        "node_a": "lettuce",
+        "relation": "on",
+        "node_b": "kitchen counter"
+    },
+    {
+        "node_a": "I",
+        "relation": "holding",
+        "node_b": "knife"
+    },
+    {
+        "node_a": "lettuce",
+        "relation": "is",
+        "node_b": "complete"
+    },
+    {
+        "node_a": "cutting task",
+        "relation": "progress",
+        "node_b": "preparing"
+    }
+]
+</user>

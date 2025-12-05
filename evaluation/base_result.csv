@@ -1,0 +1,51 @@
+env_type,task_type,task_name,task_id,total_iteration,total_time,success,max_progress,error_message
+alfred,0,Rinse off a ladle and move it to the table.,0,11,639.7557413578033,1.0,1.0,correct
+alfred,0,Put two rolls of toilet paper on the back of a toilet.,2,12,949.2151911258698,1.0,1.0,correct
+alfred,0,Put a bottle on the back of the toilet.,4,3,229.66111278533936,0.0,0.0,'NoneType' object is not iterable
+alfred,0,rinse off lettuce and put it down on the counter top,10,10,663.1328587532043,1.0,1.0,correct
+alfred,0,put a clean slice of lettuce on to the counter,15,18,1606.475043296814,1.0,1.0,correct
+alfred,0,Put two sets of keys on the shelf.,20,23,1973.0138342380524,1.0,1.0,correct
+alfred,0,Place a rinsed slice of tomato in the microwave,26,32,3583.8375351428986,0.0,0.5,correct
+alfred,0,Move two books from the bed to the desk.,31,8,625.0921511650085,1.0,1.0,correct
+alfred,0,Put two sets of keys on the couch.,48,13,1160.7106666564941,1.0,1.0,correct
+alfred,0,Carry a towel to the bath tub,40,5,247.1674346923828,1.0,1.0,correct
+alfred,0,Set plate with a spoon in it on the kitchen table,1,19,1102.1145799160004,1.0,1.0,correct
+alfred,0,Put a towel in a tub.,3,4,195.21081233024597,1.0,1.0,correct
+alfred,0,Put a glass with a butter knife in it and put them in a sink.,5,39,2833.9794278144836,0.0,0.0,correct
+alfred,0,Pick up a remote and turn on a lamp,6,6,329.44596552848816,0.0,0.5,'NoneType' object is not iterable
+alfred,0,Put a clean spatula on a wooden table.,7,16,1257.62935090065,1.0,1.0,correct
+alfred,0,hold a pillow while turning on a lamp,8,5,373.4080548286438,1.0,1.0,correct
+alfred,0,Move two CDs to the bottom drawer of the desk.,9,30,1868.7807145118713,0.0,0.5,correct
+alfred,0,Put a bowl with the watch in it on the shelf.,11,31,2392.058953523636,0.0,0.0,correct
+alfred,0,To move two bars of soap to the back of the toilet. ,12,14,782.6932027339935,1.0,1.0,correct
+alfred,0,Put a bowl on a coffee table.,13,4,160.1226086616516,1.0,1.0,correct
+alfred,0,Place a newspaper on a couch.,14,4,193.72256183624268,1.0,1.0,correct
+alfred,0,Look at a set of keys under a lit tall lamp.,16,9,587.585099697113,1.0,1.0,correct
+alfred,0,Relocate two books to a bedroom desk.,17,20,1329.175793170929,1.0,1.0,correct
+alfred,0,Move a coffee mug to a nightstand.,18,9,556.0751514434814,1.0,1.0,correct
+alfred,0,Move the bar of soap from the shelves to the metal rack. ,19,18,1150.2588639259338,1.0,1.0,correct
+alfred,0,Put a clean plate on the counter.,21,16,1293.3752181529999,1.0,1.0,correct
+alfred,0,Put a clean apple slice on the table. ,22,39,2320.999547958374,0.0,0.75,correct
+alfred,0,Turn on the lamp while holding the remote.,23,5,280.93146300315857,1.0,1.0,correct
+alfred,0,move the book to the couch ,24,4,178.88900232315063,1.0,1.0,correct
+alfred,0,Put the bowl with pencil in it on the tv stand,25,32,2438.9738461971283,0.0,0.3333333333333333,correct
+alfred,0,Place a glass cup with butter knife it on the table.,27,33,2279.3174583911896,1.0,1.0,correct
+alfred,0,Put washed lettuce in the refrigerator.,28,12,720.6428117752075,1.0,1.0,correct
+alfred,0,Examine a tv remote next to the light of a tall lamp.,29,4,272.3967785835266,1.0,1.0,correct
+alfred,0,Put the books on the desk.,30,11,664.9163324832916,1.0,1.0,correct
+alfred,0,Move a bowl with a watch inside from the desk to the side table.,32,31,1896.7041800022125,0.0,0.3333333333333333,correct
+alfred,0,"pick up keys, turn on lamp.",33,6,354.0471510887146,1.0,1.0,correct
+alfred,0,Put a pan with an apple in it in the fridge.,34,30,2511.3717386722565,0.0,0.0,correct
+alfred,0,Put a phone on a bed.,35,4,238.2228090763092,1.0,1.0,correct
+alfred,0,Put a cleaned washcloth away in a cabinet.,36,13,715.4157543182373,1.0,1.0,correct
+alfred,0,Put a cup with a butter knife in it on the kitchen island.,37,41,4216.723591327667,0.0,0.3333333333333333,correct
+alfred,0,place a sauce pan with a spatula in it on the kitchen counter,38,12,1040.4920556545258,1.0,1.0,correct
+alfred,0,Put two credit cards on a dresser.,39,8,416.368540763855,1.0,1.0,correct
+alfred,0,Place a cleaned sponge in a bathtub.,41,36,3199.2646441459656,0.0,0.6666666666666666,correct
+alfred,0,Place a clean ladle on a counter.,42,9,664.835688829422,1.0,1.0,correct
+alfred,0,move a cup with spoon in it to the sink,43,10,625.687180519104,0.0,0.3333333333333333,'NoneType' object is not iterable
+alfred,0,Place a wet sponge inside the bathtub.,45,10,825.2150719165802,1.0,1.0,correct
+alfred,0,,44,0,300.5568633079529,0,-1,"HTTPConnectionPool(host='192.168.3.101', port=12435): Read timed out. (read timeout=300)"
+alfred,0,place a knife on the microwave oven table,46,31,2360.740010738373,0.0,0.0,correct
+alfred,0,Put two newspapers away in a drawer.,47,32,2802.623448610306,0.0,0.5,correct
+alfred,0,Put a clean ice cream ladle on the counter.,49,9,831.0304780006409,1.0,1.0,correct

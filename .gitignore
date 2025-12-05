@@ -1,0 +1,83 @@
+# Python编译的字节码文件
+*.pyc
+*.pyo
+__pycache__/
+
+# Python虚拟环境文件夹
+venv/
+ENV/
+env/
+.venv/
+.virtualenv/
+
+# 打包和分发相关
+*.egg
+*.egg-info
+dist/
+build/
+*.tar.gz
+*.whl
+*.zip
+
+# 日志文件
+*.log
+
+# IDE 和编辑器相关
+# VSCode
+.vscode/
+# PyCharm
+.idea/
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+# Eclipse
+.project
+.pydevproject
+
+# 操作系统生成的文件
+.DS_Store  # macOS
+Thumbs.db  # Windows
+Desktop.ini # Windows
+
+# 临时文件
+*.swp
+*.swo
+*.bak
+
+# 配置文件
+*.env
+*.ini
+*.json
+*.yaml
+
+# jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# pyinstaller
+*.spec
+
+# Coverage reports
+.coverage
+.coverage.*
+nosetests.xml
+test_*.xml
+*.coveragerc
+
+# ckpt
+ckpt/
+human_ckpt/
+
+
+# test
+test_database/
+
+# 图片
+*.png
+
+# sql
+*.sqlite3
+*.bin
+
+# video
+*.mp4
+*.mp4

@@ -1,0 +1,182 @@
+env_type,task_type,task_name,task_id,total_iteration,total_time,success,max_progress,error_message
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,21,1242.9487781524658,1.0,1.0,correct
+alfred,5,Put the warm slice apple in the sink,1,24,2726.902562856674,1.0,1.0,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,5,Put a microwaved tomato slice on the counter.,2,30,2392.8794202804565,0.0,0.0,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,5,Put a microwaved tomato slice on the counter.,2,26,2219.7032413482666,1.0,1.0,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,5,Put a cold piece of lettuce in the sink.,5,15,825.6852414608002,1.0,1.0,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,5,Put a cold piece of lettuce in the sink.,5,14,950.0891439914703,1.0,1.0,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,5,To cool a bread slice and place it in the microwave.,7,32,3598.5834922790527,0.0,0.25,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,5,To cool a bread slice and place it in the microwave.,7,26,2193.968611240387,0.0,1.0,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,0,Put two rolls of toilet paper on the back of a toilet.,2,20,1578.4576127529144,1.0,1.0,500 Server Error: Internal Server Error for url: http://192.168.3.101:12435/env/reset
+alfred,0,Put a bottle on the back of the toilet.,4,10,562.3992185592651,0.0,0.0,correct
+alfred,0,Put a clean spatula on a wooden table.,7,18,1395.7467617988586,1.0,1.0,correct
+alfred,0,rinse off lettuce and put it down on the counter top,10,9,588.0520987510681,1.0,1.0,correct
+alfred,0,put a clean slice of lettuce on to the counter,15,30,3133.2106142044067,0.0,0.5,correct
+alfred,0,Put two sets of keys on the shelf.,20,13,755.1633176803589,1.0,1.0,correct
+alfred,0,Place a rinsed slice of tomato in the microwave,26,19,1743.2553369998932,1.0,1.0,correct
+alfred,0,Move two books from the bed to the desk.,31,8,571.4203858375549,1.0,1.0,correct
+alfred,0,Put two sets of keys on the couch.,48,32,2421.8122572898865,0.0,0.5,correct
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,10,766.843337059021,0.0,0.25,"Error code: 400 - {'error': {'code': 'RequestTimeOut', 'param': None, 'message': 'Request timed out, please try again later.', 'type': 'RequestTimeOut'}, 'id': 'chatcmpl-5fdf2f32-3ff4-9df8-95d9-3e91b5d5ae34', 'request_id': '5fdf2f32-3ff4-9df8-95d9-3e91b5d5ae34'}"
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,20,1406.7227547168732,1.0,1.0,correct
+alfred,5,Put a microwaved tomato slice on the counter.,2,30,3339.141253232956,0.0,0.0,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,20,2352.2833518981934,1.0,1.0,correct
+alfred,5,To cool a bread slice and place it in the microwave.,7,25,3221.0327117443085,0.0,0.25,"Error code: 400 - {'error': {'code': 'RequestTimeOut', 'param': None, 'message': 'Request timed out, please try again later.', 'type': 'RequestTimeOut'}, 'id': 'chatcmpl-6ee30537-f16e-903e-b0da-ac63860e77a4', 'request_id': '6ee30537-f16e-903e-b0da-ac63860e77a4'}"
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,19,1250.6230335235596,1.0,1.0,correct
+alfred,5,Put a microwaved tomato slice on the counter.,2,30,2169.4160273075104,0.0,0.0,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,32,3697.4863448143005,0.0,0.25,correct
+alfred,5,To cool a bread slice and place it in the microwave.,7,33,3595.134852170944,0.0,0.5,correct
+alfred,5,Move a butter knife and two heads of lettuce to the fridge. Slice the two heads of lettuce.,10,19,1257.607849597931,1.0,1.0,correct
+alfred,5,"Put both lettuce in the fridge, slice both lettuce.",15,30,1688.488980293274,0.0,0.75,correct
+alfred,5,Place a heated slice of apple in the fridge.,20,26,1690.332978963852,1.0,1.0,correct
+alfred,5,"Cut a slice of lettuce, chill it and put it in the sink.",26,15,1083.0049965381622,0.0,0.5,'NoneType' object is not iterable
+alfred,5,"Cut a slice of lettuce, chill it and put it in the sink.",26,41,4908.591511726379,0.0,0.25,correct
+alfred,5,Put a cold slice of potato in a sink. ,31,30,1814.449459552765,0.0,0.0,correct
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,0,4.113544464111328,0,-1,'step_summary'
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,0,4.020023822784424,0,-1,'step_summary'
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,30,2206.226583957672,0.0,0.25,correct
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,0,7.538601398468018,0,-1,Connection error.
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,0,7.319402694702148,0,-1,Connection error.
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,27,1942.654042482376,1.0,1.0,correct
+alfred,5,Put a microwaved tomato slice on the counter.,2,30,2895.4597120285034,0.0,0.75,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,19,1389.1850695610046,0.0,0.25,correct
+alfred,5,To cool a bread slice and place it in the microwave.,7,33,2492.6412105560303,0.0,0.5,correct
+alfred,5,Move a butter knife and two heads of lettuce to the fridge. Slice the two heads of lettuce.,10,19,1288.5509357452393,0.0,0.5,correct
+alfred,5,"Put both lettuce in the fridge, slice both lettuce.",15,41,3037.98228263855,0.0,0.5,correct
+alfred,5,Place a heated slice of apple in the fridge.,20,31,2467.2575702667236,0.0,0.25,correct
+alfred,5,"Cut a slice of lettuce, chill it and put it in the sink.",26,27,2085.148456096649,1.0,1.0,correct
+alfred,5,Put a cold slice of potato in a sink. ,31,29,1791.884937763214,0.0,0.0,correct
+alfred,5,Put a heated tomato slice on the counter near the coffee maker.,48,40,2701.235876560211,0.0,0.5,correct
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,22,2005.034235239029,1.0,1.0,correct
+alfred,5,Put a microwaved tomato slice on the counter.,2,26,2115.934429883957,0.0,0.0,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,17,2807.9733140468597,0.0,0.25,Connection error.
+alfred,5,Put a microwaved tomato slice on the counter.,2,31,2790.3155121803284,0.0,0.5,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,10,1370.445948600769,0.0,0.25,"Error code: 400 - {'error': {'code': 'RequestTimeOut', 'param': None, 'message': 'Request timed out, please try again later.', 'type': 'RequestTimeOut'}, 'id': 'chatcmpl-552968af-8bef-909c-8b6f-b2251d795102', 'request_id': '552968af-8bef-909c-8b6f-b2251d795102'}"
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,18,1405.8850519657135,1.0,1.0,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,0,191.89498090744019,0,-1,"Error code: 400 - {'error': {'code': 'RequestTimeOut', 'param': None, 'message': 'Request timed out, please try again later.', 'type': 'RequestTimeOut'}, 'id': 'chatcmpl-8ec861f2-d0c2-91a6-b6b8-5d5a0cc0d570', 'request_id': '8ec861f2-d0c2-91a6-b6b8-5d5a0cc0d570'}"
+alfred,5,To heat a piece of apple and place it in the sink.,4,21,2157.6754200458527,1.0,1.0,correct
+alfred,5,Put a cold piece of lettuce in the sink.,5,34,2891.791519880295,0.0,0.25,correct
+alfred,5,To cool a bread slice and place it in the microwave.,7,28,2617.996726989746,0.0,0.5,correct
+alfred,5,Move a butter knife and two heads of lettuce to the fridge. Slice the two heads of lettuce.,10,34,2770.2089767456055,0.0,0.75,correct
+alfred,5,"Put both lettuce in the fridge, slice both lettuce.",15,31,2191.4113161563873,0.0,0.5,correct
+alfred,5,Place a heated slice of apple in the fridge.,20,41,4149.637319803238,0.0,0.25,correct
+alfred,5,"Cut a slice of lettuce, chill it and put it in the sink.",26,37,2348.607177734375,0.0,0.5,correct
+alfred,5,Put a cold slice of potato in a sink. ,31,28,2060.5870971679688,0.0,0.25,correct
+alfred,5,Put a heated tomato slice on the counter near the coffee maker.,48,31,2176.004910469055,0.0,0.5,correct
+alfred,5,"Cut a slice of lettuce, chill it and put it in the sink.",26,14,1205.4238238334656,0.0,0.75,'NoneType' object is not iterable
+alfred,5,Put a cold piece of lettuce in the sink.,5,14,1205.3744444847107,1.0,1.0,correct
+alfred,5,Move a butter knife and two heads of lettuce to the fridge. Slice the two heads of lettuce.,10,32,2531.616477251053,0.0,0.75,correct
+alfred,5,Place a cooked tomato slice into the bin.,40,18,1200.5128486156464,1.0,1.0,correct
+-----
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,20,1747.4228246212006,0.0,0.75,"Error code: 400 - {'error': {'code': 'RequestTimeOut', 'param': None, 'message': 'Request timed out, please try again later.', 'type': 'RequestTimeOut'}, 'id': 'chatcmpl-33367a10-2471-92dd-aa43-1902965bf483', 'request_id': '33367a10-2471-92dd-aa43-1902965bf483'}"
+alfred,5,Put the warm slice apple in the sink,1,17,1304.2308340072632,1.0,1.0,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,20,1658.740867614746,1.0,1.0,correct
+alfred,5,Move a butter knife and two heads of lettuce to the fridge. Slice the two heads of lettuce.,10,30,2012.2881441116333,0.0,0.75,correct
+alfred,5,"Put both lettuce in the fridge, slice both lettuce.",15,32,2271.7679376602173,0.0,0.75,correct
+alfred,5,Place a heated slice of apple in the fridge.,20,21,1256.0143086910248,1.0,1.0,correct
+alfred,5,"Cut a slice of lettuce, chill it and put it in the sink.",26,31,1814.3744943141937,0.0,0.75,correct
+alfred,5,Put a cold slice of potato in a sink. ,31,30,2588.5743951797485,0.0,0.0,correct
+alfred,5,Place a cooked tomato slice into the bin.,40,16,987.6196572780609,1.0,1.0,correct
+alfred,5,Put a heated tomato slice on the counter near the coffee maker.,48,22,2359.6353545188904,0.0,0.5,"Error code: 400 - {'error': {'code': 'RequestTimeOut', 'param': None, 'message': 'Request timed out, please try again later.', 'type': 'RequestTimeOut'}, 'id': 'chatcmpl-edfe5468-6b20-9800-9f65-615cb7761184', 'request_id': 'edfe5468-6b20-9800-9f65-615cb7761184'}"
+alfred,5,Put a microwaved tomato slice on the counter.,2,28,2901.558966398239,1.0,1.0,correct
+alfred,5,Put a microwaved slice of bread in the fridge.,3,18,1053.6221992969513,1.0,1.0,correct
+alfred,5,Put a cold piece of lettuce in the sink.,5,30,2232.8425879478455,0.0,0.5,correct
+alfred,5,TO heat a bread slice and put in on the table by the spoon.,6,41,4621.325176477432,0.0,0.5,correct
+alfred,5,To cool a bread slice and place it in the microwave.,7,17,1024.436531305313,1.0,1.0,correct
+alfred,5,"Put two cabbages in the refrigerator, use the knife to cut the cabbages",8,41,3971.9473593235016,0.0,0.75,correct
+alfred,5,"Pick up knife, slice apple, put knife in bowl, heat slice of apple in microwave, put apple slice on table.",9,41,3923.66650724411,0.0,0.5,correct
+alfred,5,To heat a piece of apple and place it in the fridge.,11,21,1489.2582001686096,1.0,1.0,correct
+alfred,5,Put a cooled piece of an apple on a stand.,12,37,2943.41574716568,0.0,0.5,correct
+alfred,5,Cooking a sliced apple in the microwave. Then put it to the fridge.,13,35,3662.2412474155426,0.0,0.25,correct
+alfred,5,Place a chilled apple section into the bin.,14,30,1888.8408913612366,0.0,0.5,correct
+alfred,5,Place a cooled tomato slice in the microwave.,16,44,2479.892950296402,0.0,0.5,correct
+alfred,5,Place a heated apple slice on the large table,17,17,970.400616645813,0.0,0.0,correct
+alfred,5,Throw out a chilled piece of apple in a garbagecan.,18,15,993.7405371665955,1.0,1.0,correct
+alfred,5,Put the chilled sliced tomato in the microwave,19,28,1919.911732673645,0.0,0.5,correct
+alfred,5,Place a cooked slice of apple to the right of the yellow knife on the counter.,21,42,3269.812903404236,0.0,0.5,correct
+alfred,5,Put a slice of heated bread in the fridge.,22,31,3831.34765625,0.0,0.5,correct
+alfred,5,Place a cold apple slice on the table.,23,21,1084.8858530521393,1.0,1.0,correct
+alfred,5,Put a cooked slice of tomato on a kitchen counter.,24,32,2376.3054044246674,0.0,0.5,correct
+alfred,5,"Slice the potato, put slice in fridge, put it in the microwave",25,23,1444.1648478507996,1.0,1.0,correct
+alfred,5,"Slice the bread, cook a slice in the microwave, put it in the fridge",27,24,1657.9822752475739,1.0,1.0,correct
+alfred,5,"Put both lettuce in the fridge, slice both lettuce",28,24,2067.542699813843,0.0,0.5,correct
+alfred,5,Put a knife and microwaved apple slice in the sink.,29,22,2373.0034437179565,1.0,1.0,correct
+alfred,5,Put a cold slice of tomato on top of a sponge in the sink.,30,29,3058.309233903885,0.0,0.25,correct
+alfred,5,Put a heated chunk of apple in the fridge.,32,18,1143.6407554149628,1.0,1.0,correct
+alfred,5,Slice a heated potato with a knife and throw it into a garbagecan.,33,23,1925.2712671756744,1.0,1.0,correct
+alfred,5,"Place two heads of lettuce into a refrigerator, retrieving a  knife to slice them.",34,29,2474.4757101535797,0.0,0.5,correct
+alfred,5,Put a warm apple slice in the refrigerator. ,35,20,1320.4774293899536,1.0,1.0,correct
+alfred,5,Throw out a microwaved slice of potato into the garbagecan.,36,30,2683.0435993671417,1.0,1.0,correct
+alfred,5,Put cold lettuce in the sink.,37,31,3243.6654403209686,0.0,0.5,correct
+alfred,5,place a cold potato slice in the oven,38,36,4200.057621717453,0.0,0.5,correct
+alfred,5,Place a cooked apple slice into a fridge.,39,18,1422.5356788635254,1.0,1.0,correct
+alfred,5,place a cooled sliced apple down on the black table at the end of the kitchen counter,41,38,3350.9532041549683,0.0,0.5,correct
+alfred,5,Set a heated tomato slice on the island.,42,42,3616.156517267227,1.0,1.0,correct
+alfred,5,place a hot bread slice on the table,43,19,1348.1442849636078,1.0,1.0,correct
+alfred,5,"slice a tomato, heat it up in the microwave, and place it in the sink",44,16,1153.8375763893127,1.0,1.0,correct
+alfred,5,Put the cooked tomato slice on the kitchen island,45,23,1356.8630394935608,1.0,1.0,correct
+alfred,5,Put the chilled slice apple in the trash bin,46,17,914.0640687942505,1.0,1.0,correct
+alfred,5,to cook a sliced tomato to throw it in the trash.,47,41,4183.0089247226715,0.0,0.25,correct
+alfred,5,Put two heads of lettuce into the fridge and use a knife to slice them.,49,30,2189.17524766922,1.0,1.0,correct
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,30,2189.4163024425507,0.0,0.0,correct
+---------------------------
+alfred,5,Warming up an apple slice and put it in a garbagecan.,0,26,2183.5106105804443,1.0,1.0,correct
+alfred,5,Put the warm slice apple in the sink,1,17,1535.299762248993,1.0,1.0,correct
+alfred,5,To heat a piece of apple and place it in the sink.,4,16,1542.9444663524628,1.0,1.0,correct
+alfred,5,Move a butter knife and two heads of lettuce to the fridge. Slice the two heads of lettuce.,10,22,2253.9541811943054,1.0,1.0,correct
+alfred,5,"Put both lettuce in the fridge, slice both lettuce.",15,17,3875.8958740234375,1.0,1.0,correct
+alfred,5,Place a heated slice of apple in the fridge.,20,27,2067.824136734009,1.0,1.0,correct
+alfred,5,"Cut a slice of lettuce, chill it and put it in the sink.",26,16,1227.5973422527313,1.0,1.0,correct
+alfred,5,Put a cold slice of potato in a sink. ,31,36,4289.814646482468,0.0,0.25,correct
+alfred,5,Place a cooked tomato slice into the bin.,40,29,3238.628116607666,1.0,1.0,correct
+alfred,5,Put a heated tomato slice on the counter near the coffee maker.,48,26,2876.081246137619,1.0,1.0,correct
+----------------
+alfred,5,Put a heated tomato slice on the counter near the coffee maker.,48,30,4120.646037817001,0.0,0.5,correct
+alfred,5,Put a heated tomato slice on the counter near the coffee maker.,48,26,2876.081246137619,1.0,1.0,correct
+----------------
+alfred,5,Put a microwaved tomato slice on the counter.,2,36,4630.626747846603,1.0,1.0,correct
+alfred,5,Put a microwaved slice of bread in the fridge.,3,26,2855.7719480991364,1.0,1.0,correct
+alfred,5,Put a cold piece of lettuce in the sink.,5,14,1297.3668901920319,1.0,1.0,correct
+alfred,5,TO heat a bread slice and put in on the table by the spoon.,6,33,4034.1600551605225,0.0,0.5,'NoneType' object is not iterable
+alfred,5,To cool a bread slice and place it in the microwave.,7,18,1622.5474298000336,1.0,1.0,correct
+alfred,5,"Pick up knife, slice apple, put knife in bowl, heat slice of apple in microwave, put apple slice on table.",9,4,275.36134791374207,0.0,0.5,"mapping values are not allowed here
+  in ""<unicode string>"", line 4, column 87:
+     ... equence: slice, heat, cool. Task: Heat apple slice in microwave.
+                                         ^"
+alfred,5,To heat a piece of apple and place it in the fridge.,11,21,2231.977430820465,1.0,1.0,correct
+alfred,5,"Put two cabbages in the refrigerator, use the knife to cut the cabbages",8,45,5436.021459579468,0.0,0.75,correct
+alfred,5,Put a cooled piece of an apple on a stand.,12,37,4887.188585758209,0.0,0.5,correct
+alfred,5,Cooking a sliced apple in the microwave. Then put it to the fridge.,13,37,4399.4293892383575,0.0,0.25,correct
+alfred,5,Place a chilled apple section into the bin.,14,27,3327.967526912689,0.0,0.25,correct
+alfred,5,Place a cooled tomato slice in the microwave.,16,19,1738.5779588222504,1.0,1.0,correct
+alfred,5,Place a heated apple slice on the large table,17,17,1737.953411102295,1.0,1.0,correct
+alfred,5,Throw out a chilled piece of apple in a garbagecan.,18,33,3819.7472751140594,0.0,0.5,correct
+alfred,5,Put the chilled sliced tomato in the microwave,19,24,2576.5683386325836,1.0,1.0,correct
+alfred,5,Place a cooked slice of apple to the right of the yellow knife on the counter.,21,30,4323.743157863617,0.0,0.25,correct
+alfred,5,Put a slice of heated bread in the fridge.,22,22,2179.8539679050446,1.0,1.0,correct
+alfred,5,Place a cold apple slice on the table.,23,21,1084.8858530521393,1.0,1.0,correct
+alfred,5,Put a cooked slice of tomato on a kitchen counter.,24,23,2895.4710347652435,1.0,1.0,correct
+alfred,5,"Slice the potato, put slice in fridge, put it in the microwave",25,26,3515.304417848587,1.0,1.0,correct
+alfred,5,"Slice the bread, cook a slice in the microwave, put it in the fridge",27,17,1954.5593252182007,1.0,1.0,correct
+alfred,5,"Put both lettuce in the fridge, slice both lettuce",28,32,3614.74528837204,0.0,0.75,correct
+alfred,5,Put a knife and microwaved apple slice in the sink.,29,19,2746.2855565547943,1.0,1.0,correct
+alfred,5,Put a cold slice of tomato on top of a sponge in the sink.,30,29,3058.309233903885,0.0,0.25,correct
+alfred,5,Put a heated chunk of apple in the fridge.,32,24,2377.68896484375,1.0,1.0,correct
+alfred,5,Slice a heated potato with a knife and throw it into a garbagecan.,33,23,1925.2712671756744,1.0,1.0,correct
+alfred,5,"Place two heads of lettuce into a refrigerator, retrieving a  knife to slice them.",34,26,2375.177549123764,0.0,0.75,correct
+alfred,5,Put a warm apple slice in the refrigerator. ,35,23,1969.7086033821106,1.0,1.0,correct
+alfred,5,Throw out a microwaved slice of potato into the garbagecan.,36,30,2683.0435993671417,1.0,1.0,correct
+alfred,5,Put cold lettuce in the sink.,37,15,1344.299105644226,1.0,1.0,correct
+alfred,5,place a cold potato slice in the oven,38,21,2570.18096780777,1.0,1.0,correct
+alfred,5,Place a cooked apple slice into a fridge.,39,42,5820.725689172745,0.0,0.5,correct
+alfred,5,place a cooled sliced apple down on the black table at the end of the kitchen counter,41,37,4651.053910017014,0.0,0.5,correct
+alfred,5,Set a heated tomato slice on the island.,42,18,2081.3068585395813,1.0,1.0,correct
+alfred,5,place a hot bread slice on the table,43,21,2584.1176359653473,1.0,1.0,correct
+alfred,5,Put the cooked tomato slice on the kitchen island,45,34,4806.858742237091,0.0,0.75,correct
+alfred,5,"slice a tomato, heat it up in the microwave, and place it in the sink",44,20,1700.395187139511,0.0,0.0,correct
+alfred,5,Put the chilled slice apple in the trash bin,46,17,1530.1954696178436,1.0,1.0,correct
+alfred,5,to cook a sliced tomato to throw it in the trash.,47,27,3148.8761551380157,1.0,1.0,correct
+alfred,5,Put two heads of lettuce into the fridge and use a knife to slice them.,49,30,3392.620842695236,0.0,0.75,correct
+alfred,5,Put two heads of lettuce into the fridge and use a knife to slice them.,49,20,1906.1236605644226,1.0,1.0,correct
+alfred,0,Rinse off a ladle and move it to the table.,0,17,1135.1734132766724,1.0,1.0,correct
+alfred,0,Put two rolls of toilet paper on the back of a toilet.,2,15,1378.959030866623,1.0,1.0,correct
+alfred,0,Put two rolls of toilet paper on the back of a toilet.,2,15,1961.6422877311707,1.0,1.0,correct

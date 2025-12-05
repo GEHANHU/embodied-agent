@@ -1,0 +1,85 @@
+#### Example A - Failure
+~~~INPUT
+Task: Slice a tomato;
+Log: """I executed the `find` action to locate a tomato. The action was successful,
+and now I am close to the object even though it wasn''t initially visible in my
+field of view. Observing the environment, I can see a tomato on the countertop
+near a sink with a potato inside it. Now that I have found the tomato, I am ready for the next step in my task.
+
+Then, I attempted to pick up a knife, but the action was invalid because the knife
+is not visible.
+"""
+
+Reflections of Failed Actions: - pick_up: I should find the object before picking it up.
+
+Capable Actions:
+- find
+- pick_up
+~~~
+
+~~~OUTPUT
+Outcome: Failure
+
+Semantic Memory:
+When slicing an object: 
+1. find the object (Move the object to a right place if neccessary). 
+2. find a knife.
+3. pick up the knife(empty your hands first if neccessary).
+4. silice the object.
+~~~
+
+#### Example B - Success
+~~~INPUT
+Task: Put a ovend tomato slice on the counter.
+Log:
+"""
+First, I was initialized in a kitchen and noticed a toaster
+oven, green cutting board, and bowl on the countertop to my left. Then, I successfully
+located a tomato near the sink using the `find` action. Next, I attempted to pick
+up a knife but failed as it wasn''t visible. After multiple successful `find` actions,
+I located and picked up a butter knife from the countertop. With the butter knife,
+I successfully sliced the tomato, resulting in visible slices. 
+I put the knife down and then successfully picked up the tomato.
+After finding the oven, I opened it, revealing a black mug inside. With the
+oven door open, I placed the tomato next to the mug on the turntable and
+then closed the oven. Finally, I turned on the oven. 
+Now that the oven is turned on, I executed the `turn_off("oven")` action, and the environmental
+feedback confirms that it was successful.
+Then, I executed the `open("oven")` action. 
+Then, I executed the `find("tomato")` action, and the environmental feedback confirms
+that it was successful.
+Finally, I executed the `pick_up("tomato")` action.
+Then, I executed the `find("CounterTop")` action, and the environmental feedback
+confirms that it was successful. Since I have
+successfully navigated to the CounterTop, I put down the tomato.
+"""
+
+Reflections of Failed Actions: - pick_up: I should find the object before picking it up.
+
+Capable Actions:
+- find
+- pick_up
+- slice
+- put_down
+- open
+- close
+- turn_on
+- turn_off
+~~~
+
+~~~OUTPUT
+Outcome: Success
+
+Semantic Memory:
+When encoutered a cooking-related task, please follow the strategy below:
+1. Check whether need to prepocess the materials, such as rinsing, slicing, etc.... If there is any, then:
+    i. Preparing everything needed for performing prepocessing, such as finding a knife for slicing.
+2. Determine is there any object to be heated. If there is any, then:
+    i. Determine what instrument to use to heat the objects.
+    ii. Open the instrument(if neccessary),and put the objects in.
+    iii. Close the instrument(if neccessary), and turn on the instrument.
+    iv. Turn off the instrument(and open the instrumentif neccessary).
+    v. Take heated objects out(and close the instrumentif neccessary).
+3. Determine where to put the objects.
+4. Put down the objects.
+~~~

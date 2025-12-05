@@ -1,0 +1,48 @@
+1. Take out the tissue box and place it on top of the drawers. (pick and place)
+Action Plan:
+ - navigate_to("sink") # You may try different possibtions to find the target objects.
+ - ask("Did I see the TissueBox?") # Ask any question if you are not sure.  (optional)
+ - pick_up("TissueBox") # If you find TissueBox. (But if you can not find it, you may need to try other positions)
+ - close("drawer")
+ - navigate_to("drawer")
+ - put_down()
+ - task_completed()
+
+2. Put the washed apple on the table. (pick, clean, then place in receptacle)
+Action Plan:
+ - navigate_to("table") # if you can not **directly see** the apple on the table, try other positions.
+ - navigate_to("oven") # If you can find that the apple is in the oven you are facing.
+ - ask("Is the apple located in the oven?") # Ask any question if you are not sure.
+ - open("oven") # You need to open oven first before you try to pick up apple into it!!!!!!!!!!
+ - pick_up("apple") # Now you are holding the apple!
+ - close("oven")
+ - navigate_to("sink") # You must find the target receptacle first before you put the object dowe!
+ - put_down() # You must put down the apple first before opening the faucet!
+ - ask("Is the apple successfully placed in the sink?") # Ask any question if you are not sure.  (optional)
+ - turn_on("tap")
+ - turn_off("tap")
+ - pick_up("apple") # You must pick it up again!!!
+ - ask("Is the apple picked up successfully?") # Ask any question if you are not sure. (optional)
+ - navigate_to("desk") 
+ - put_down()
+ - task_completed()
+
+3. Place a hot apple on a counter. (pick, heat, then place in a receptacle)
+Action Plan:
+ - navigate_to("desk") # if you can find apple on the desk.
+ - pick_up("apple") # Now you are holding the apple. You should hold a apple before you try to find oven if you want to heat the apple up!
+ - navigate_to("oven")
+ - open("oven") # We consider an object is heated if you put it into the oven, closed it.
+ - put_down()
+ - close("oven")
+ - open("oven")
+ - pick_up("apple")
+ - close("oven")
+ - navigate_to("CounterTop")
+ - put_down()
+ - task_completed()
+
+
+
+
+
